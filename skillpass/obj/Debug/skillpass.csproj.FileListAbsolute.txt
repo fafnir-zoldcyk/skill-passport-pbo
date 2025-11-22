@@ -1,0 +1,14 @@
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.csproj.AssemblyReference.cache
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.Form1.resources
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.Form2.resources
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.Properties.Resources.resources
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.csproj.GenerateResource.cache
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.csproj.CoreCompileInputs.cache
+D:\dd\skillpass\skillpass\bin\Debug\skillpass.exe.config
+D:\dd\skillpass\skillpass\bin\Debug\skillpass.exe
+D:\dd\skillpass\skillpass\bin\Debug\skillpass.pdb
+D:\dd\skillpass\skillpass\bin\Debug\System.Data.SqlClient.dll
+D:\dd\skillpass\skillpass\bin\Debug\System.Data.SqlClient.xml
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.csproj.Up2Date
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.exe
+D:\dd\skillpass\skillpass\obj\Debug\skillpass.pdb
